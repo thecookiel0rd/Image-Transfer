@@ -1,0 +1,9 @@
+services:
+  server:
+    image: pos61/img_server:latest
+    container_name: img-server
+    ports:
+      - "3307:3307"
+    volumes:
+      - ./received:/data
+    restart: unless-stopped
